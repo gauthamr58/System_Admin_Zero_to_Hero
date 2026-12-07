@@ -1,5 +1,6 @@
-1 What is CMOS
-CMOS (Complementary Metal-Oxide-Semiconductor) commonly refers to the, small battery-backed memory traditionally used to store the BIOS settings.
+1 What is **CMOS**
+
+**CMOS (Complementary Metal-Oxide-Semiconductor)** commonly refers to the, small battery-backed memory traditionally used to store the BIOS settings.
 It stores,
 * System date and time
 * Boot device priority (SSD, HDD, USB)
