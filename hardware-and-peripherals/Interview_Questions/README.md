@@ -171,4 +171,28 @@ Examples:
 | Power Good (PWR_OK) | 🩶 Grey |
 
 
+## 8 - How do you check the SMPS is faulty or not ?
+
+1. Check the basic symptoms
+
+- Computer does not turn on.
+- Computer shuts down or restarts randomly.
+- Burning smell from the SMPS.
+- SMPS produces unusual noises.
+- Computer shuts down under heavy load.
+
+These symptoms can also be caused by other faulty components.
+
+2. Paperclip test (jumper test)
+
+- The paperclip test checks whether the SMPS can turn on independently of the motherboard.
+
+- It works by connecting the **green wire (PS_ON) to a black wire (GND)** on a conventional ATX connector.
+
+- However, a dedicated **PSU jumper or tester** is safer than using a paperclip. 
+
+- Disconnect the computer components and AC power before fitting the tester.
+
+Note: A spinning SMPS fan does not guarantee that the SMPS is working correctly. Some modern SMPS fans also remain stationary under low load.
+
 
