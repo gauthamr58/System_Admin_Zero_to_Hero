@@ -1,4 +1,4 @@
-1 What is **CMOS**
+## 1 - What is **CMOS**
 
 **CMOS (Complementary Metal-Oxide-Semiconductor)** commonly refers to the, small battery-backed memory traditionally used to store the BIOS settings.Its installed on the motherboard.
 It stores,
@@ -43,4 +43,27 @@ It stores,
 
 
 So, for modern laptops and PCs, its primary job is to keep the **Real-Time Clock (RTC)** running even when the computer is switched off or disconnected from power..
+
+## 2 - What is BIOS?
+
+BIOS stands for Basic Input/Output System.
+
+It is firmware stored on a chip on the computer's motherboard. It is responsible for initializing and checking hardware components when you turn on your computer and starting the process of loading the operating system.
+It performs POST(power-on-self-test)
+
+## 3 - What is the difference between DDR3 and DDR4 RAM?
+
+DDR3 and DDR4 are different generations of RAM (Random Access Memory). DDR stands for Double Data Rate. DDR4 is the successor to DDR3, offering higher speed, lower power consumption and greater memory capacity.
+
+| Feature | DDR3 | DDR4 |
+|---|---|---|
+| Introduced | 2007 | 2014 |
+| Speed | 800–2133 MT/s | 1600–3200 MT/s |
+| Voltage | 1.5 V | 1.2 V |
+| Desktop RAM Pins | 240 | 288 |
+| Laptop RAM Pins | 204 | 260 |
+| Power Consumption | Higher | Lower |
+| Bandwidth | Lower | Higher |
+| Memory Capacity | Lower | Higher |
+| Performance | Slower | Generally faster |
 
