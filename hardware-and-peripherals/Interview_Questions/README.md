@@ -73,3 +73,44 @@ DDR3 and DDR4 are different generations of RAM (Random Access Memory). DDR stand
 - MT/s (Mega Transfers per Second): Measures the number of data transfers per second.
 - Although DDR4 and DDR5 desktop RAM both have 288 pins, they have different notch positions and electrical      specifications. Therefore, they are not interchangeable.
 - **Bandwidth** refers to the maximum amount of data that can be transferred between the RAM and the processor per second. It is measured in GB/s.
+
+Example:
+How to calculate RAM bandwidth
+Bandwidth = Transfer rate × Bus width in bytes
+
+For DDR4-3200:
+- Transfer rate = 3200 MT/s
+- Bus width = 64 bits = 8 bytes
+- Bandwidth = 3200 × 8 = 25,600 MB/s = 25.6 GB/s
+  
+
+## 4 - What are the different types of Motherboards?
+
+ - **E-ATX (Extended Advanced Technology Extended)** : Larger motherboard used in high-end gaming computers and workstations. Offers more space for expansion and additional components.
+ 
+ - **ATX (Advanced Technology Extended)** : A common standard desktop motherboard. Provides multiple RAM slots, **PCIe slots** and connectivity options. (PCIe - Peripheral Component Interconnect Express) 
+ 
+ - **Micro-ATX (mATX)** : Smaller than ATX, with fewer expansion slots. Commonly used in office computers and budget gaming PCs.
+ 
+ - **Mini-ITX (Information Technology Extended)** : Compact motherboard designed for small-form-factor computers. Usually has two RAM slots and one PCIe expansion slot.
+
+### **Notes**
+
+1. Motherboards are classified based on their form factors. They differ in physical size, expansion slots, connectivity and case compatibility.
+
+2. laptop motherboards generally do not follow standard form factors such as ATX, Micro-ATX or Mini-ITX.
+
+
+## 5 - What is HDD, SSD and SATA ?
+
+1. **HDD (Hard Disk Drive)** : A storage device that stores data on spinning magnetic disks.
+
+2. **SSD (Solid State Drive)** : A storage device that uses flash memory to store data without moving parts.
+
+3. **SATA (Serial Advanced Technology Attachment)**: An interface used to connect HDDs and SSDs to the motherboard.
+
+4. **NVMe SSD (Non-Volatile Memory Express)** : NVMe SSD is a modern high-speed storage device that uses the PCIe interface and NVMe protocol. Compared to traditional HDDs and SATA SSDs, NVMe SSDs provide higher bandwidth, faster data transfer rates and lower latency
+
+
+
+
