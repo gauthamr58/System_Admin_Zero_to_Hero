@@ -55,15 +55,20 @@ It performs POST(power-on-self-test)
 
 DDR3 and DDR4 are different generations of RAM (Random Access Memory). DDR stands for Double Data Rate. DDR4 is the successor to DDR3, offering higher speed, lower power consumption and greater memory capacity.
 
-| Feature | DDR3 | DDR4 |
-|---|---|---|
-| Introduced | 2007 | 2014 |
-| Speed | 800–2133 MT/s | 1600–3200 MT/s |
-| Voltage | 1.5 V | 1.2 V |
-| Desktop RAM Pins | 240 | 288 |
-| Laptop RAM Pins | 204 | 260 |
-| Power Consumption | Higher | Lower |
-| Bandwidth | Lower | Higher |
-| Memory Capacity | Lower | Higher |
-| Performance | Slower | Generally faster |
+| Feature | DDR3 | DDR4 | DDR5 |
+|---|---|---|---|
+| Introduced | 2007 | 2014 | 2020 |
+| Speed | 800–2133 MT/s | 1600–3200 MT/s | 3200–8800 MT/s |
+| Voltage | 1.5 V | 1.2 V | 1.1 V |
+| Desktop RAM Pins | 240 | 288 | 288 |
+| Laptop RAM Pins | 204 | 260 | 262 |
+| Common Capacity per Stick | 1–8 GB | 4–32 GB | 8–64 GB |
+| Power Efficiency | Low | Better | Higher |
+| Bandwidth | Low | Higher | Highest |
+| Performance | Slower | Faster | Generally fastest |
+| On-die ECC | No | No | Yes |
+| Backward Compatibility | No | No | No |
 
+### Notes
+- MT/s (Mega Transfers per Second): Measures the number of data transfers per second.
+- 
