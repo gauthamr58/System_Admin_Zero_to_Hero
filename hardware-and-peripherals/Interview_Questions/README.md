@@ -173,7 +173,7 @@ Examples:
 
 ## 8 - How do you check the SMPS is faulty or not ?
 
-1. Check the basic symptoms
+1. **Check the basic symptoms**
 
 - Computer does not turn on.
 - Computer shuts down or restarts randomly.
@@ -183,7 +183,7 @@ Examples:
 
 These symptoms can also be caused by other faulty components.
 
-2. Paperclip test (jumper test)
+2. **Paperclip test (jumper test)**
 
 - The paperclip test checks whether the SMPS can turn on independently of the motherboard.
 
@@ -195,4 +195,11 @@ These symptoms can also be caused by other faulty components.
 
 Note: A spinning SMPS fan does not guarantee that the SMPS is working correctly. Some modern SMPS fans also remain stationary under low load.
 
+3. **Multimeter test**
+
+- A multimeter can be used to measure the DC output voltages and compare them with the acceptable ATX voltage ranges.
+
+4. **Using an SMPS Tester**
+
+5. **Replacement method** : Replace the suspected SMPS with a compatible, known-good SMPS. If the computer works normally, the original SMPS is likely faulty. This method can also help identify faults that occur only under load.
 
