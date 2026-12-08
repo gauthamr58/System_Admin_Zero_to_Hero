@@ -71,4 +71,5 @@ DDR3 and DDR4 are different generations of RAM (Random Access Memory). DDR stand
 
 ### Notes
 - MT/s (Mega Transfers per Second): Measures the number of data transfers per second.
-- 
+- Although DDR4 and DDR5 desktop RAM both have 288 pins, they have different notch positions and electrical      specifications. Therefore, they are not interchangeable.
+- **Bandwidth** refers to the maximum amount of data that can be transferred between the RAM and the processor per second. It is measured in GB/s.
