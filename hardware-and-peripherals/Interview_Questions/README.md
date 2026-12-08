@@ -153,3 +153,22 @@ Examples:
 | Purpose | Processing and immediate access | Long-term data storage |
 | Examples | Registers, Cache, RAM, ROM | HDD, SSD, USB Drive |
 
+
+## 7 - What is SMPS , Its wire colors and Voltages ?
+
+**SMPS stands for Switched-Mode Power Supply**. It converts AC power from the electrical outlet into regulated DC power required by computer components such as the motherboard, CPU, HDD and SSD.
+
+| Voltage / Signal | Wire Colour |
+|---|---|
+| +5 V | 🔴 Red |
+| -5 V | ⚪ White (Obsolete) |
+| +12 V | 🟡 Yellow |
+| -12 V | 🔵 Blue |
+| +3.3 V | 🟠 Orange |
+| Ground (0 V) | ⚫ Black |
+| +5 V Standby | 🟣 Purple |
+| Power ON (PS_ON) | 🟢 Green |
+| Power Good (PWR_OK) | 🩶 Grey |
+
+
+
