@@ -112,5 +112,44 @@ For DDR4-3200:
 4. **NVMe SSD (Non-Volatile Memory Express)** : NVMe SSD is a modern high-speed storage device that uses the PCIe interface and NVMe protocol. Compared to traditional HDDs and SATA SSDs, NVMe SSDs provide higher bandwidth, faster data transfer rates and lower latency
 
 
+## 6 -  What are the types of Memory in computers?
 
+## Types of Computer Memory
+
+Computer memory is mainly classified into two types:
+
+### 1. Primary Memory
+
+Primary memory stores data and instructions required by the CPU
+for processing. It is generally faster than secondary memory.
+
+| Type | Description | Volatile |
+|---|---|---|
+| Registers | Smallest and fastest memory inside the CPU | Yes |
+| Cache | Stores frequently accessed data and instructions | Yes |
+| RAM | Temporarily stores running programs and data | Yes |
+| ROM | Stores firmware and permanent instructions | No |
+
+### 2. Secondary Memory
+
+Secondary memory is used for long-term data storage.
+It retains data even when the computer is powered off.
+
+Examples:
+- HDD (Hard Disk Drive)
+- SSD (Solid State Drive)
+- USB Flash Drive
+- Memory Card
+- CD and DVD
+
+### Difference Between Primary and Secondary Memory
+
+| Feature | Primary Memory | Secondary Memory |
+|---|---|---|
+| Speed | Faster | Slower |
+| Capacity | Generally lower | Generally higher |
+| Cost per GB | Higher | Lower |
+| Volatility | Volatile or non-volatile | Non-volatile |
+| Purpose | Processing and immediate access | Long-term data storage |
+| Examples | Registers, Cache, RAM, ROM | HDD, SSD, USB Drive |
 
