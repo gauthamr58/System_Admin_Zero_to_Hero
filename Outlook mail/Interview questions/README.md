@@ -137,4 +137,30 @@ Many Office 365 plans are now branded as Microsoft 365. Microsoft 365 can also i
 | **Microsoft Defender** | Security and threat protection |
 | **Microsoft Purview** | Compliance and data governance |
 
+Microsoft 365 provides different subscription plans depending on customer requirements. 
+
+For individuals, we have Personal and Family plans. 
+
+For small and medium-sized businesses, we have Business Basic, Business Standard and Business Premium. 
+
+For enterprises, we have E3 and E5, along with F1 and F3 for frontline workers. 
+
+These plans differ in terms of application availability, storage, security, identity management and device management capabilities.
+
+## Q19. What are the new features of Office 365?
+
+- Cloud-based email – Exchange Online.
+- Cloud storage – OneDrive and SharePoint.
+- Real-time collaboration – Multiple users can edit documents simultaneously.
+- Automatic updates – Regular application and security updates.
+- Microsoft Teams – Chat, video meetings and collaboration.
+- Shared mailboxes – Multiple users can access a common mailbox.
+- MFA – Multifactor authentication for enhanced security.
+- Centralized administration – Manage users, groups and licenses.
+- Device management – Using Microsoft Intune.
+- Advanced security – Using Microsoft Defender.
+- Compliance management – Using Microsoft Purview.
+- AI integration – Microsoft Copilot.
+These features depend on the Microsoft 365 subscription and licensing.
+
 
