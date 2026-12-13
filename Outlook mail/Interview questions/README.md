@@ -161,6 +161,7 @@ These plans differ in terms of application availability, storage, security, iden
 - Advanced security – Using Microsoft Defender.
 - Compliance management – Using Microsoft Purview.
 - AI integration – Microsoft Copilot.
+
 These features depend on the Microsoft 365 subscription and licensing.
 
 
