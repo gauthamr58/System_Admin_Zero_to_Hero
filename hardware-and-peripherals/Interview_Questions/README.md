@@ -203,3 +203,298 @@ Note: A spinning SMPS fan does not guarantee that the SMPS is working correctly.
 
 5. **Replacement method** : Replace the suspected SMPS with a compatible, known-good SMPS. If the computer works normally, the original SMPS is likely faulty. This method can also help identify faults that occur only under load.
 
+
+---
+
+## 🖥️ 9. What is the difference between Intel Core i3, i5 and i7?
+
+Intel Core i3, i5 and i7 are different processor performance tiers developed by Intel.
+
+| Feature | Core i3 | Core i5 | Core i7 |
+|---|---|---|---|
+| Category | Entry-level | Mid-range | High-performance |
+| Performance | Basic | Moderate to high | High |
+| Multitasking | Basic | Good | Heavy multitasking |
+| Cache Memory | Generally smaller | Medium | Generally larger |
+| Usage | Browsing and MS Office | Business applications | Virtualization and demanding applications |
+| Cost | Low | Moderate | High |
+
+The main differences are in the number of cores, threads, clock speed, cache memory and processing capabilities.
+
+> 💡 **Important:** The number of cores, threads and overall performance depend on the processor generation and specific model. A newer-generation Core i5 can outperform an older-generation Core i7.
+
+---
+
+## 🔵 10. What is a Blue Screen problem, and how do you solve it?
+
+**BSOD stands for Blue Screen of Death.**
+
+It occurs when the Windows operating system encounters a critical error from which it cannot safely recover. Windows stops its operations and displays a blue screen with a stop code.
+
+### ⚠️ Common Causes
+
+- Faulty RAM or HDD/SSD.
+- Corrupted or incompatible device drivers.
+- Corrupted Windows system files.
+- CPU overheating.
+- Hardware failure.
+- Incompatible Windows updates or software.
+
+### 🛠️ Troubleshooting Steps
+
+1. Identify and note the BSOD stop code.
+2. Check recently installed hardware, software and drivers.
+3. Boot the system into Safe Mode.
+4. Update or roll back problematic device drivers.
+5. Check Event Viewer for system errors.
+6. Run Windows Memory Diagnostic.
+7. Check HDD/SSD health.
+8. Check CPU temperature and cooling fan.
+9. Repair corrupted Windows system files.
+10. Perform System Restore or reinstall Windows if necessary, after backing up user data.
+
+### 💻 Useful Commands
+
+| Command | Purpose |
+|---|---|
+| `mdsched.exe` | Windows Memory Diagnostic |
+| `eventvwr.msc` | Opens Event Viewer |
+| `sfc /scannow` | Scans and repairs protected system files |
+| `DISM /Online /Cleanup-Image /RestoreHealth` | Repairs the Windows component store |
+| `chkdsk C: /scan` | Scans the file system for errors |
+
+> 💡 **Interview Tip:** Always identify the stop code and root cause before replacing hardware or reinstalling the operating system.
+
+---
+
+## 💾 11. What is Virtual Memory?
+
+Virtual memory is a memory management technique used by the operating system that allows applications to use virtual address space independently of physical RAM.
+
+When physical RAM becomes insufficient, the operating system can temporarily move inactive memory pages to HDD or SSD storage.
+
+In Windows, this is supported by a paging file called **pagefile.sys**.
+
+### 📌 Advantages
+
+- Helps prevent out-of-memory errors.
+- Supports multitasking.
+- Improves memory management.
+- Allows applications to use more committed memory than physical RAM alone can support.
+
+### ⚙️ How to Configure Virtual Memory in Windows
+
+1. Press `Windows + R`.
+2. Type `sysdm.cpl` and press Enter.
+3. Navigate to the **Advanced** tab.
+4. Under Performance, click **Settings**.
+5. Select the **Advanced** tab.
+6. Under Virtual Memory, click **Change**.
+7. Select System managed size or configure a custom size.
+
+> ⚠️ Virtual memory backed by disk storage is slower than physical RAM. Excessive paging can cause system performance issues. Windows should generally be allowed to manage the paging file automatically.
+
+---
+
+## ⚡ 12. What is Cache Memory?
+
+Cache memory is a small, high-speed memory located inside or close to the CPU that temporarily stores frequently or recently accessed data and instructions.
+
+It helps the CPU access data faster without repeatedly accessing RAM, thereby improving system performance.
+
+### 📊 Types of Cache Memory
+
+| Cache Level | Speed | Capacity |
+|---|---|---|
+| L1 Cache | Fastest | Smallest |
+| L2 Cache | Slower than L1 | Larger than L1 |
+| L3 Cache | Slower than L2 | Generally the largest |
+
+### 🔄 Memory Speed Hierarchy
+
+```text
+CPU Cache → RAM → SSD → HDD
+ Fastest               Slowest
+```
+
+### 📌 Advantages
+
+- Reduces CPU data access time.
+- Improves processing speed.
+- Reduces frequent access to RAM.
+- Improves overall system performance.
+
+> 💡 **Cache Hit:** Required data is available in the cache.
+>
+> **Cache Miss:** Required data is unavailable in the cache and must be retrieved from a lower cache level or RAM.
+
+---
+
+## 🔌 13. What are the different types of SMPS in computers?
+
+**SMPS stands for Switched-Mode Power Supply.**
+
+It converts AC (Alternating Current) power into regulated DC (Direct Current) power required by computer components such as the motherboard, CPU, HDD, SSD and graphics card.
+
+### 📊 Types of SMPS
+
+| Type | Description |
+|---|---|
+| AT | Used in older desktop computers |
+| ATX | Commonly used in modern desktop computers |
+| SFX | Used in compact desktop computers |
+| TFX | Used in slim desktop computers |
+| Flex ATX | Used in certain compact computers and small servers |
+
+### 🔧 Classification Based on Cable Management
+
+- **Non-Modular:** All power cables are permanently attached.
+- **Semi-Modular:** Some cables are fixed, while others are detachable.
+- **Fully Modular:** All external component power cables are detachable.
+
+### ⚡ Common SMPS Connectors
+
+| Connector | Purpose |
+|---|---|
+| 20/24-pin ATX | Motherboard power |
+| 4/8-pin CPU | Processor power |
+| 6/8-pin PCIe | Graphics card power |
+| 15-pin SATA | HDD and SSD power |
+| 4-pin Molex | Older drives and accessories |
+
+> 💡 ATX is one of the most commonly used power supply standards in desktop computers.
+
+---
+
+## 🔄 14. System continuously restarting – What could be the problem?
+
+A computer may continuously restart due to hardware failure, overheating, unstable power supply, driver issues or operating system corruption.
+
+### 🔍 Identifying the Problem
+
+| Situation | Possible Issue |
+|---|---|
+| Restarting before POST completes | RAM, SMPS, CPU or motherboard |
+| Restarting inside BIOS | Hardware, power supply or overheating |
+| Restarting while loading Windows | OS corruption, driver or storage issue |
+| Working normally in Safe Mode | Driver, application or startup service issue |
+| Restarting during heavy usage | Overheating or insufficient power supply |
+| Restarting with a blue screen | Driver, RAM, hardware or OS issue |
+
+### 🛠️ Troubleshooting Steps
+
+1. Check whether the system restarts before or after loading Windows.
+2. Check the power supply and SMPS.
+3. Check CPU temperature and cooling fan.
+4. Disconnect power, reseat the RAM and test individual RAM sticks.
+5. Check whether the system is stable inside BIOS.
+6. Boot Windows into Safe Mode.
+7. Check recently installed drivers, applications and Windows updates.
+8. Check Event Viewer for system errors.
+9. Run memory and storage diagnostics.
+10. Repair Windows system files.
+11. Test with known-good compatible hardware components if necessary.
+
+### 🛡️ What is Safe Mode?
+
+Safe Mode is a diagnostic startup mode in Windows that starts the operating system with only essential drivers, files and services.
+
+It is used to troubleshoot driver conflicts, software issues, startup failures, BSOD and continuous system restarts.
+
+### ⚙️ How to Enter Safe Mode in Windows 10/11
+
+1. Press and hold the **Shift** key and click **Restart**.
+2. Select **Troubleshoot**.
+3. Select **Advanced Options**.
+4. Select **Startup Settings**.
+5. Click **Restart**.
+6. Select the required Safe Mode option.
+
+| Function Key | Startup Option |
+|---|---|
+| F4 | Safe Mode |
+| F5 | Safe Mode with Networking |
+| F6 | Safe Mode with Command Prompt |
+
+### 🔀 Normal Mode vs Safe Mode
+
+| Normal Mode | Safe Mode |
+|---|---|
+| Loads normal drivers and services | Loads essential drivers and services |
+| Startup applications are loaded | Most startup applications are disabled |
+| Full graphics driver support | Basic display driver support |
+| Used for daily activities | Used for troubleshooting |
+| Networking is available | Networking requires Safe Mode with Networking |
+
+> 💡 If the system works normally in Safe Mode but restarts in Normal Mode, the issue may be related to a driver, application or startup service. However, hardware faults cannot be completely ruled out.
+
+---
+
+## 🚫 15. Computer not powering on – How do you troubleshoot?
+
+If a computer is not powering on, it could be due to a faulty power supply, power cable, power button, loose connection or motherboard failure.
+
+### ⚠️ Possible Causes
+
+- Faulty power socket.
+- Damaged or loose power cable.
+- Faulty UPS.
+- Faulty SMPS.
+- Damaged cabinet power button.
+- Loose motherboard power connectors.
+- Internal short circuit.
+- Motherboard failure.
+
+### 🛠️ Troubleshooting Steps
+
+1. Check whether the power socket is working.
+2. Check the UPS and power cable connections.
+3. Test with a known-good power cable.
+4. Check whether the SMPS power switch is ON.
+5. Disconnect external peripheral devices.
+6. Perform a power drain by unplugging the power cable and holding the power button for 15–30 seconds.
+7. With power disconnected, check the motherboard 24-pin and CPU 4/8-pin power connectors.
+8. Check the cabinet power button and front-panel connections.
+9. Test with a known-good compatible SMPS.
+10. If the issue persists, suspect a motherboard fault or internal short circuit and escalate or replace the faulty component.
+
+### 📊 No Power vs No POST vs No Display vs No Boot
+
+| Issue | Description |
+|---|---|
+| No Power | No lights, fan movement or signs of power |
+| No POST | System powers on but fails the Power-On Self-Test |
+| No Display | System powers on but nothing appears on the monitor |
+| No Boot | System completes POST but fails to load the operating system |
+
+> ⚠️ **Safety Precaution:** Always disconnect the power supply before handling internal hardware components. Never open the SMPS casing.
+
+### 🎯 Interview Answer
+
+If a computer is not powering on, I first check the power socket, UPS, power cable and SMPS. Then I perform a power drain and check the motherboard power connectors and cabinet power button.
+
+If the issue persists, I test with a known-good compatible SMPS. If the system still does not power on, I suspect a motherboard fault or an internal short circuit and troubleshoot accordingly.
+
+---
+
+## 📝 Quick Revision
+
+| Topic | Key Point |
+|---|---|
+| Intel Core i3 | Entry-level processor |
+| Intel Core i5 | Mid-range processor |
+| Intel Core i7 | High-performance processor |
+| BSOD | Critical Windows system error |
+| Virtual Memory | Virtual address space and paging file |
+| Cache Memory | High-speed CPU memory |
+| SMPS | Converts AC into regulated DC |
+| POST | Power-On Self-Test |
+| BIOS | Basic Input/Output System |
+| Safe Mode | Diagnostic Windows startup mode |
+| Power Drain | Discharges residual power |
+| No Boot | Operating system fails to load |
+
+---
+
+> 🚀 **Troubleshooting Approach:** Identify → Diagnose → Isolate → Resolve → Verify → Document.
+
