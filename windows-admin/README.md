@@ -172,3 +172,70 @@ When you turn on a computer, UEFI initializes the hardware, performs hardware ch
 | Hardware Support | Older hardware | Modern hardware |
 | Windows 11 Support | Not officially supported | Supported |
 
+
+### 13. What is the difference between 32 bit and 64 bit ver of windows?
+
+| Feature | 32-bit Windows (x86) | 64-bit Windows (x64) |
+|---|---|---|
+| Architecture | 32-bit | 64-bit |
+| Maximum RAM | Generally 4 GB | Depends on Windows edition |
+| Register Size | 32 bits | 64 bits |
+| Memory Address Space | 2^32 bytes (4 GB) | 2^64 bytes theoretically (16 EB) |
+| Performance | Suitable for basic workloads | Better for memory-intensive workloads |
+| Application Support | 32-bit applications | Both 32-bit and 64-bit applications |
+| Driver Support | 32-bit drivers | 64-bit drivers |
+| Processor Requirement | 32-bit or compatible 64-bit CPU | 64-bit CPU |
+| Security | Fewer architecture-specific protections | Enhanced security protections |
+| Multitasking | Limited by available memory | Better with larger RAM capacity |
+| Windows 11 Support | Not supported | Supported |
+| Usage | Older computers | Modern computers |
+
+### 14. What are security patches and Different types of patches and updates?
+
+| Patch Type | Description |
+|---|---|
+| Security Update | Fixes known security vulnerabilities in software or operating systems. |
+| Critical Update | Fixes a critical non-security-related issue. |
+| Cumulative Update (CU) | Includes previous applicable fixes along with new security and quality fixes. |
+| Quality Update | Improves security, reliability, stability and performance. |
+| Feature Update | Introduces new features and upgrades the operating system version. |
+| Hotfix | Fixes a specific software issue or defect. |
+| Out-of-Band (OOB) Update | Released outside the regular patch schedule to address urgent issues. |
+| Zero-Day Patch | Addresses a vulnerability disclosed or exploited before a fix was available. |
+| Definition Update | Updates antivirus and malware detection signatures. |
+| Servicing Stack Update (SSU) | Improves the Windows update installation mechanism. |
+| Driver Update | Fixes hardware driver issues, including security vulnerabilities. |
+| Firmware Update | Fixes vulnerabilities and issues in hardware firmware. |
+| Update Rollup | A collection of multiple fixes packaged into a single update. |
+| Service Pack | A collection of updates, fixes and enhancements used primarily in older Windows versions. |
+
+### 15. What is a Service Pack (SP)?
+
+A Service Pack (SP) is a collection of previously released software updates, security patches, bug fixes, performance improvements and sometimes new features bundled into a single installation package.
+
+### 16. What are Critical Patches?
+
+Critical patches are high-priority software updates released by vendors to address severe vulnerabilities or major software issues that could compromise system security, stability or availability.
+
+### 17. How do you see the IP address in system?
+
+ipconfig
+
+### 18. How do you see the MAC address in system?
+
+MAC stands for Media Access Control. A MAC address is a hardware or software-assigned identifier associated with a network interface card (NIC). It operates at Layer 2 (Data Link Layer) of the OSI model.
+
+A standard MAC address is 48 bits long and represented by 12 hexadecimal characters.
+
+Example: 00-1A-2B-3C-4D-5E
+
+Commands:
+
+``` 
+getmac  
+
+getmac /v
+
+ipconfig /all
+```
+
